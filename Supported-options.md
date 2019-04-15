@@ -22,18 +22,18 @@ Note that in case of `yahoo.co.uk` amass will start working against `co.uk`. Thi
 
 ## Masscan
 
-Masscan deep inside launches it with `-oX -`, meaning the output will be written as XML to stdout. So don't try to change that, that won't work.
+Masscan deep inside is launched with `-oX -`, meaning the output will be written as XML to stdout. So don't try to change that, that won't work.
 
-Masscan is primarily used to find open ports, not scan banner. Masscan does not find banners very well. So for now limit yourself with `-p` option. However, you can use any port format masscan supports.
+Masscan is primarily used for finding open ports, not grabbing banners. Masscan does not find banners very well. So for now limit yourself with `-p` option. However, you can use any port format masscan supports.
 
 For example, `-p80,443` will work ok, as well as `-p1-65535`.
 
 ## Nmap
 
-Nmap can find open ports as well as banners, so options `-p80`, `-sV` are fine. Other options are not guaranteed. Most likely, the program won't successfully scan UDP for now. This is know and will be addressed ASAP.
+Nmap can find open ports as well as banners, so options `-p80`, `-sV` are fine. Other options are not guaranteed. Most likely, the program won't successfully scan UDP for now. This is known and will be addressed ASAP.
 
 Deep inside nmap uses `-oX -` to get a nice and parsable output format, so please don't specify those yourself.
 
 ## Nmap only open
 
-This will launch nmap with usual arguments, however it will launch only against open ports. Primary use for this is to grab banners on open ports, which were acquired after masscan finished finding ports. So `-sV` is good here. Others are not guaranteed 
+This will launch nmap with usual arguments, however it will be launched only against open ports. Primary use for this is to grab banners on open ports, which were acquired after masscan finished finding ports. So `-sV` is good here. Others are not guaranteed 
