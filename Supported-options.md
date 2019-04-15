@@ -36,4 +36,8 @@ Deep inside nmap uses `-oX -` to get a nice and parsable output format, so pleas
 
 ## Nmap only open
 
-This will launch nmap with usual arguments, however it will be launched only against open ports. Primary use for this is to grab banners on open ports, which were acquired after masscan finished finding ports. So `-sV` is good here. Others are not guaranteed 
+This will launch nmap with usual arguments, however it will be launched only against open ports. Primary use for this is to grab banners on open ports, which were acquired after masscan finished finding ports. So `-sV` is good here. Others are not guaranteed
+
+## Dirsearch
+
+Dirsearch is good with different extensions, this is a primary use-case. Use comma-separated extensions. For example `php,txt`
