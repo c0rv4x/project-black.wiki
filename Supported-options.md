@@ -41,3 +41,7 @@ This will launch nmap with usual arguments, however it will be launched only aga
 ## Dirsearch
 
 Dirsearch is good with different extensions, this is a primary use-case. Use comma-separated extensions. For example `php,txt`
+
+## Patator
+
+Patator should be ok with different options you can imagine. I have tried SSH and FTP which seem to be working well. Other options are not guaranteed, although you might try, feedback is always welcome!
