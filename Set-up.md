@@ -2,14 +2,6 @@
 
 Quick set up can be done with `docker-compose up`
 
-### Docker not found
-
-If docker is not found, do
-
-```
-sudo curl -sSL https://get.docker.com/ | sh
-```
-
 ## Long
 
 To set up this you will need
@@ -71,6 +63,14 @@ In the main app directory run `python3 server.py`
 In the main app directory run `python3 spawn_worker.py amass`
 
 ## Troubleshooting
+
+### Docker not found
+
+If docker is not found, do
+
+```
+sudo curl -sSL https://get.docker.com/ | sh
+```
 
 ### Not authenticated
 
