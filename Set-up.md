@@ -5,7 +5,6 @@ Quick set up can be done with `docker-compose up`
 ## Long
 
 To set up this you will need
-
 * RabbitMQ
 * Postgres
 * python3 - this works on python3.6 and probably won't work on other versions, but you can try
@@ -21,7 +20,30 @@ Install with the credentials from https://github.com/c0rvax/project-black/blob/m
 
 ### Install Python3 
 
-Install that for your architecture (3.6 and 3.7 seem to be OK). Next install dependencies from https://github.com/c0rvax/project-black/blob/master/requirements.txt
+Install that for your architecture (3.6 and 3.7 seem to be OK).
+
+Example setup for Ubuntu:
+
+```
+sudo apt-get update
+sudo apt-get install -y software-properties-common
+sudo add-apt-repository ppa:jonathonf/python-3.6
+sudo apt-get update
+
+sudo apt install -y \
+    build-essential \
+    python3.6 \
+    python3.6-dev \
+    python3-pip
+
+sudo python3.6 -m pip install --upgrade pip
+```
+
+Next install dependencies from https://github.com/c0rvax/project-black/blob/master/requirements.txt
+
+```
+sudo python3.6 -m pip install -r requirements.txt
+```
 
 ### Install nodejs
 
