@@ -69,3 +69,9 @@ In the main app directory run `python3 server.py`
 ### Run amass worker
 
 In the main app directory run `python3 spawn_worker.py amass`
+
+## Troubleshooting
+
+### Not authenticated
+
+Some browsers like Firefox ESR (which is default in Debian, at least in my Debian) does not support Basic Authentication for some reason. In such cases please try diffrnet browser, for example, Chrome, Firefox or Safari.
