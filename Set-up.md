@@ -2,6 +2,8 @@
 
 Quick set up can be done with `docker-compose up`
 
+You would need docker-compose and docker for that. 
+
 ## Long
 
 To set up this you will need
